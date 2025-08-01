@@ -9,6 +9,23 @@
     "capabilities": {
         "untrustedWorkspaces": {
             "supported": false
+
+                "abl.formatting.createStatementAlignment": {
+                    "type": "boolean",
+                    "default": true,
+                    "description": "Align CREATE statement assignments similar to ASSIGN blocks"
+                },
+                "abl.formatting.whereClauseAlignment": {
+                    "type": "boolean",
+                    "default": true,
+                    "description": "Align AND/OR under WHERE in multi-line WHERE clauses"
+                },
+                "abl.formatting.assignmentAlignment": {
+                    "type": "boolean",
+                    "default": true,
+                    "description": "Align assignment statements inside ASSIGN blocks"
+                }
+
         }
     },
     "repository": {
