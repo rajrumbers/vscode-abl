@@ -8,6 +8,20 @@ Currently, this extension is available for free; however, please note that some 
 🆕 🚀 This extension is now [sponsored](https://community.progress.com/s/question/0D5Pb00002M3AAsKAN/exciting-news-progress-openedge-sponsors-vs-code-plugin) by Progress Software! 🚀
 
 ## Features
+
+
+## New Formatting Configuration Options
+
+The following configuration options have been added to support OpenEdge ABL formatting:
+
+*   **`abl.formatting.createStatementAlignment` (default: `true`)**: Aligns `CREATE` statement assignments similar to `ASSIGN` blocks.
+*   **`abl.formatting.whereClauseAlignment` (default: `true`)**: Aligns `AND`/`OR` under `WHERE` in multi-line `WHERE` clauses.
+*   **`abl.formatting.assignmentAlignment` (default: `true`)**: Aligns assignment statements inside `ASSIGN` blocks.
+
+See the `examples/` directory for example usage.
+
+
+
 * Syntax highlighting
 * OpenEdge project configuration (propath, database connections, aliases, etc.)
 * Multi-threaded background compiler
